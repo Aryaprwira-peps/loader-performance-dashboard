@@ -53,9 +53,7 @@ Automated flagging system built directly into the dashboard. Data points that fa
 <!-- Add your screenshots here after uploading -->
 | Preview | Description |
 |---|---|
-| `screenshot_overview.png` | Monthly overview panel |
-| `screenshot_daily.png` | Daily granularity drill-down |
-| `screenshot_anomaly.png` | Anomaly detection highlight layer |
+| `screenshots/Screenshot dashboard xcl.png` | Dashboard overview — loader performance monitoring |
 
 ---
 
